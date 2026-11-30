@@ -8,7 +8,7 @@ int main()
 	for (i=0;i<n;i++)
 	{
 		printf("element number %d: ",i+1);
-		scanf("%d",a[i]);
+		scanf("%d",&a[i]);
 	}
 	printf("Positive elemnts:");
 	for(i=0;i<n;i++)
