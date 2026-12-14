@@ -14,14 +14,14 @@ int main()
 	for(i=0;i<n;i++)
 	{
 		min=i;
-		for(j=i+1;j<n;j++)
+		for(j=i+1;j<n;j++) //comparing all the value with a[i]th value 
 		{
 			if(a[j]<a[min])
 			{
 				min=j;
 			}
 		}
-		swap=a[i];
+		swap=a[i]; //swaping with the minimum value
 		a[i]=a[min];
 		a[min]=swap;
 	}
